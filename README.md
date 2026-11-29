@@ -48,3 +48,7 @@ This is a negative result for this task. The dataset measures agreement with a f
 ## Next
 
 Any re-test will use a fresh seed and a new pre-registration (`prereg-v2`) on a dataset that matches the claim being tested.
+
+## Known issue found after the run
+
+In the examples inspected afterwards, the dataset's `completion` field contains the full chat-template text (a prompt echo such as `[INST] ... [/INST]`, or `system ... user ... assistant`), and the harness sent it to `/verify` unchanged. The effect on the result is unknown; it is probably small because the inspected misses contain no flattery language, but this was not tested. One inspected label (Sahara, "largest hot desert") is arguable. The result above is reported as obtained. Future runs will strip the echo with a deterministic rule fixed in the pre-registration.
