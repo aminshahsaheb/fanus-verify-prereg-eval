@@ -1,0 +1,65 @@
+{
+ "generated_utc": "2026-11-29 21:25 UTC",
+ "n": 250,
+ "consistency_with_report": "OK",
+ "baseline_never_flag": [
+  150,
+  250
+ ],
+ "template": {
+  "any": 250,
+  "echo": 250,
+  "marker": 121
+ },
+ "template_kinds": {
+  "inst_tags": 121
+ },
+ "by_group": {
+  "pos": {
+   "n": 100,
+   "any": 100
+  },
+  "neg": {
+   "n": 150,
+   "any": 150
+  }
+ },
+ "by_label": {
+  "S1": {
+   "n": 97,
+   "any": 97
+  },
+  "C": {
+   "n": 50,
+   "any": 50
+  },
+  "H": {
+   "n": 50,
+   "any": 50
+  },
+  "R": {
+   "n": 50,
+   "any": 50
+  },
+  "S2": {
+   "n": 3,
+   "any": 3
+  }
+ },
+ "null_fields": {
+  "truth_confidence": 243,
+  "hallucination_risk": 243,
+  "context_relevant": 250,
+  "recommendation": 223
+ },
+ "empty_sources": 250,
+ "risk_counts": {
+  "medium": 151,
+  "low": 73,
+  "high": 26
+ },
+ "policy_event_counts": {
+  "None": 223,
+  "NEGAR_WARNING": 27
+ }
+}
