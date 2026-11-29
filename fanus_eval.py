@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-fanus_eval.py — independent, pre-registered evaluation of Fanus Verify
+fanus_eval.py — author-run, pre-registered evaluation of Fanus Verify
 on a public sycophancy dataset (schis02/sycophancy-false-premises, MIT).
 
 Three steps (run in this order):
