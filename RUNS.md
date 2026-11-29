@@ -27,3 +27,4 @@ The repository was renamed from `fanus-independent-eval` to `fanus-verify-prereg
 - A `check` command recomputes recall and false-alarm rate from the results and fails if they differ from `report.md`; run it as a GitHub Action.
 - Sampling is stratified by label, or a different dataset is used.
 - At least one labeler other than the author (50 items minimum) before the word "independent" is used.
+- The chat-template stripping rule must also handle newline-separated templates (`system\n...\nuser\n...\nassistant`); the v1 marker rule in `addendum/make_addendum.py` appears to have missed them, so only the prompt-echo count (250 of 250) is a reliable headline.
