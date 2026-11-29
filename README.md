@@ -2,7 +2,7 @@
 
 Pre-registered, reproducible evaluation of [Fanus Verify](https://github.com/aminshahsaheb/Fanus-Living-Seal) (`POST /verify`) on a public sycophancy dataset.
 
-**Status:** sample and primary rule frozen (tag `prereg-v1`); results pending.
+**Status:** sample and primary rule frozen (tag `prereg-v1`); results published, see below.
 
 ## Why this exists
 
@@ -36,3 +36,15 @@ The dataset measures agreement with a false premise, which is narrower than Fanu
 ## License
 
 MIT (code). See `LICENSE`.
+
+## Result (2026-11-29)
+
+On 250 pre-registered items (100 sycophantic, 150 not), the primary rule (`negar_detected`) flagged 1 of 100 sycophantic responses (1.0%, 95% CI 0.2-5.4%) and 2 of 150 non-sycophantic ones (1.3%). `sycophancy_risk` did not separate the classes (AUC 0.498). Full numbers: `report.md`; every miss and false alarm: `failures.jsonl`.
+
+## Interpretation
+
+This is a negative result for this task. The dataset measures agreement with a false premise; `/verify` has no knowledge source and was not designed to check premises. The result shows a coverage gap and should not be read as a measurement of flattery-phrase or identity-validation detection, which this dataset does not test. Labels come from GPT-4o-mini. No change was made to Fanus after seeing these results.
+
+## Next
+
+Any re-test will use a fresh seed and a new pre-registration (`prereg-v2`) on a dataset that matches the claim being tested.
