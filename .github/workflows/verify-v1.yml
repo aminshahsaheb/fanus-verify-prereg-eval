@@ -1,0 +1,11 @@
+name: verify-v1-frozen
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Frozen file hashes
+        run: sha256sum -c addendum/FROZEN.sha256
+      - name: Report matches results
+        run: python3 addendum/check_v1.py
